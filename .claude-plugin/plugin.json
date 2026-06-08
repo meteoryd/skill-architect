@@ -1,0 +1,9 @@
+{
+  "name": "skill-architect",
+  "version": "1.0.0",
+  "description": "A meta-skill for designing, evaluating, and shipping Claude Code skills — and for packaging them into installable plugins. Covers the full lifecycle: draft a SKILL.md, run evals, iterate, optimize triggering, then wrap into a plugin published on GitHub.",
+  "author": {
+    "name": "skill-architect contributors",
+    "email": ""
+  }
+}

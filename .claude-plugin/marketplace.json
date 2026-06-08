@@ -1,0 +1,14 @@
+{
+  "name": "skill-architect",
+  "owner": {
+    "name": "skill-architect contributors",
+    "email": ""
+  },
+  "plugins": [
+    {
+      "name": "skill-architect",
+      "source": "./",
+      "description": "Meta-skill that walks Claude through creating, evaluating, iterating, and shipping Claude Code skills — and wrapping them into installable plugins. Single SKILL.md, no external dependencies."
+    }
+  ]
+}
